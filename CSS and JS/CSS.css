@@ -1,0 +1,118 @@
+/* ลบ margin ขอบขาว */
+body {
+    margin: 0;
+}
+
+  /* การตกแต่งปุ่ม Play และ Stop */
+        .video-controls {
+            position: absolute;
+            bottom: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            justify-content: center;
+            width: 100%;
+            z-index: 10;
+        }
+
+        .video-controls button {
+            background-color: rgba(0, 0, 0, 0.7);
+            color: white;
+            font-size: 14px;
+            padding: 8px 15px;
+            border-radius: 5px;
+            margin: 0 10px;
+            transition: background-color 0.3s;
+        }
+
+        .video-controls button:hover {
+            background-color: rgba(0, 0, 0, 0.9);
+        }
+
+        .video-controls i {
+            margin-right: 5px;
+            font-size: 18px;
+        }
+
+        
+/* จัดฟอร์มให้อยู่กลางจอ */
+.form-wrapper {
+    position: absolute;
+    top: 48%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 100%;
+    max-width: 500px;
+}
+
+/* ทำให้ card โปร่งใสเล็กน้อย */
+.form-card {
+    background: rgba(255, 255, 255, 0.602);
+    border-radius: 15px;
+}
+
+/* ปรับสี Drop-down */
+.form-select {
+    background-color: #0d6efd;   /* สีพื้นหลัง */
+    color: white;               /* สีตัวอักษร */
+    border: none;
+    font-weight: 500;
+}
+
+/* สีตอนคลิก */
+.form-select:focus {
+    background-color: #0b5ed7;
+    color: white;
+    box-shadow: 0 0 0 0.25rem rgba(13,110,253,.25);
+}
+
+/* เปลี่ยนสี option ตอนเปิด (บาง browser อาจไม่รองรับทั้งหมด) */
+.form-select option {
+    color: black;
+    background-color: white;
+}
+
+.student-name{
+    text-align: center;
+    font-size: 20px;
+    font-weight: 600;
+    color: #0b5ed7;
+
+    padding: 6px 15px;
+    margin-bottom: 30px;
+
+    border-radius: 15px;
+
+    display: inline-block;
+}
+
+h5.student-name{
+    display: block;
+    text-align: center;
+}
+
+/* Navbar โปร่งใส ไม่มีพื้นหลัง */
+.transparent-navbar{
+    background: transparent !important;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+/* ตัวอักษรเมนู */
+.transparent-navbar .nav-link{
+    color: white;
+    font-weight: 500;
+}
+
+/* hover */
+.transparent-navbar .nav-link:hover{
+    color: #0b5ed7;
+}
+
+/* logo */
+.transparent-navbar .navbar-brand{
+    color: white;
+    font-weight: 600;
+}
